@@ -3,8 +3,8 @@ import { useEffect, useState } from "react";
 
 function Countdown() {
 
-  // Fecha del evento
-  const eventDate = new Date("2027-01-30T18:00:00-06:00").getTime();
+  // Fecha y hora de la ceremonia religiosa
+  const eventDate = new Date("2027-01-30T13:00:00-06:00").getTime();
 
   const [timeLeft, setTimeLeft] = useState({
     days: 0,
@@ -50,8 +50,9 @@ function Countdown() {
   return (
 
     <div className="countdown">
-       <p className="countdown-title">
-      SOLO FALTAN
+
+      <p className="countdown-title">
+        SOLO FALTAN
       </p>
 
       <div className="countdown-container">

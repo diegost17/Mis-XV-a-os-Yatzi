@@ -110,18 +110,23 @@
    AGRADECIMIENTO FINAL
 ================================ */
 
+
+/* ================================
+   AGRADECIMIENTO FINAL
+================================ */
+
 .final-gratitude {
   position: relative;
-  padding: 85px 25px;
+  padding: 75px 25px;
   text-align: center;
-  background: #eee5d9;
-  color: #5c493d;
+  background: #DDE5D9;
+  color: #405747;
   overflow: hidden;
 }
 
 .final-ornament {
   display: block;
-  color: #b99a68;
+  color: #879B82;
   font-size: 30px;
   margin: 15px auto;
 }
@@ -130,6 +135,7 @@
   font-family: "Playfair Display", serif;
   font-size: 36px;
   font-weight: 400;
+  color: #405747;
   margin-bottom: 25px;
 }
 
@@ -138,7 +144,7 @@
   margin: 15px auto;
   font-size: 15px;
   line-height: 1.9;
-  color: #77675c;
+  color: #596B5B;
 }
 
 .final-gratitude h3 {
@@ -146,9 +152,18 @@
   font-size: 27px;
   font-weight: 400;
   font-style: italic;
-  color: #a78554;
+  color: #71866E;
   margin-top: 25px;
 }
+
+.final-divider {
+  color: #879B82;
+}
+
+.final-divider span:not(:nth-child(2)) {
+  background: #A8B7A3;
+}
+
 
 
 /* ================================

@@ -1,6 +1,7 @@
 import "../styles/invitation.css";
 import "../styles/gratitude.css";
 import Countdown from "../components/Countdown";
+import RevealSection from "../components/RevealSection";
 
 function Hero() {
   return (
@@ -28,7 +29,7 @@ function Hero() {
           <h2>Yatziri</h2>
 
           <p className="hero-invitation">
-            Me encantaría compartir contigo
+            Me encantaría que compartieras conmigo
             este día tan especial.
           </p>
 
@@ -39,7 +40,7 @@ function Hero() {
           </div>
 
           <p className="scroll-text">
-            DESLIZA PARA DESCUBRIR
+            Descrubre
           </p>
 
           <span className="scroll-arrow">↓</span>
@@ -51,7 +52,7 @@ function Hero() {
 {/* AGRADECIMIENTO ESPECIAL */}
 
 {/* AGRADECIMIENTO ESPECIAL */}
-<section className="gratitude-section">
+<RevealSection className="gratitude-section">
 
   <span className="gratitude-ornament">✧</span>
 
@@ -59,7 +60,7 @@ function Hero() {
     CON AMOR Y AGRADECIMIENTO
   </p>
 
-  <h2>A las personas especiales de mi vida</h2>
+  <h2>A las personas más especiales de mi vida</h2>
 
   <div className="gratitude-divider">
     <span></span>
@@ -89,27 +90,27 @@ function Hero() {
 
   <span className="gratitude-ornament">✧</span>
 
-</section>
+</RevealSection>
 
 
 
 
       {/* CUENTA REGRESIVA */}
-      <section className="countdown-section">
+      <RevealSection className="countdown-section">
         <p className="section-subtitle">
-          UN DÍA INOLVIDABLE SE ACERCA
+          SE ACERCA UN DÍA INOLVIDABLE
         </p>
 
         <Countdown />
 
-      </section>
+      </RevealSection>
 
 
       {/* CEREMONIA RELIGIOSA */}
-      <section className="event-section">
+      <RevealSection className="event-section">
         <span className="event-icon">✧</span>
         <p className="section-subtitle">
-          ACOMPAÑAME A CELEBRAR
+          ACOMPÁÑAME A CELEBRAR
         </p>
         <h2>Ceremonia religiosa</h2>
         <p className="event-time">
@@ -132,11 +133,11 @@ function Hero() {
             VER UBICACIÓN
           </a>
 
-      </section>
+      </RevealSection>
 
 
       {/* RECEPCIÓN */}
-      <section className="event-section reception-section">
+      <RevealSection className="event-section reception-section">
 
         <span className="event-icon">✧</span>
 
@@ -151,11 +152,11 @@ function Hero() {
         </p>
 
         <p className="event-place">
-          Salon Santa Cruz
+          Salón Santa Cruz
         </p>
 
         <p className="event-address">
-          Sta. Cruz 3, San Sebastian, 56600 Chalco de Díaz Covarrubias, Méx.
+          Sta. Cruz 3, San Sebastián, 56600 Chalco de Díaz Covarrubias, Méx.
         </p>
         <a
           className="location-button"
@@ -167,11 +168,11 @@ function Hero() {
         </a>
         
 
-      </section>
+      </RevealSection>
 
 
       {/* CÓDIGO DE VESTIMENTA */}
-      <section className="event-section">
+      <RevealSection className="event-section">
 
         <span className="event-icon">✧</span>
 
@@ -182,14 +183,14 @@ function Hero() {
         <h2>Formal</h2>
 
         <p className="event-address">
-          Celebremos esta ocasión con elegancia.
+         Celebremos juntos esta ocasión tan especial con elegancia y estilo
         </p>
 
-      </section>
+      </RevealSection>
 
 
 {/* AGRADECIMIENTO FINAL */}
-<section className="final-gratitude">
+<RevealSection className="final-gratitude">
 
   <span className="final-ornament">✧</span>
 
@@ -201,8 +202,8 @@ function Hero() {
   </p>
 
   <p>
-    Gracias por ser parte de mis XV años y por hacer
-    que este día sea un recuerdo inolvidable.
+   Gracias por acompañarme en la celebración de mis XV años 
+   y por hacer que este día sea un recuerdo inolvidable.
   </p>
 
   <div className="final-divider">
@@ -215,7 +216,7 @@ function Hero() {
 
   <span className="final-ornament">✧</span>
 
-</section>
+</RevealSection>
 
 
     </div>

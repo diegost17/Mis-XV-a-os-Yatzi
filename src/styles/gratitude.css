@@ -1,0 +1,188 @@
+
+
+/* AGRADECIMIENTO ESPECIAL */
+
+.gratitude-section {
+  padding: 35px 25px;
+  text-align: center;
+  background: #faf7f2;
+  color: #5c493d;
+}
+
+.gratitude-ornament {
+  display: block;
+  font-size: 30px;
+  color: #b99a68;
+  margin: 8px auto;
+}
+
+.gratitude-section h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 30px;
+  font-weight: 400;
+  margin: 20px auto;
+  max-width: 550px;
+  line-height: 1.4;
+}
+
+.gratitude-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  color: #b99a68;
+  font-size: 20px;
+  margin: 15px auto 20px;
+}
+
+.gratitude-divider span:not(:nth-child(2)) {
+  width: 55px;
+  height: 1px;
+  background: #c5a779;
+}
+
+/* NOMBRES */
+
+.gratitude-person {
+  margin: 18px auto;
+}
+
+.gratitude-role {
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #a78554;
+  margin-bottom: 8px;
+}
+
+.gratitude-person h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 27px;
+  font-weight: 400;
+  color: #5c493d;
+  margin: 0;
+}
+
+/* MENSAJE */
+
+.gratitude-text {
+  max-width: 550px;
+  margin: 20px auto 12px;
+  font-size: 15px;
+  line-height: 1.9;
+  color: #77675c;
+}
+
+.gratitude-highlight {
+  max-width: 500px;
+  margin: 15px auto;
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  font-size: 17px;
+  color: #a78554;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+  .gratitude-section {
+    padding: 60px 22px;
+  }
+
+  .gratitude-section h2 {
+    font-size: 26px;
+  }
+
+  .gratitude-person h3 {
+    font-size: 24px;
+  }
+
+  .gratitude-text {
+    font-size: 14px;
+  }
+
+}
+
+
+
+/* ================================
+   AGRADECIMIENTO FINAL
+================================ */
+
+.final-gratitude {
+  position: relative;
+  padding: 85px 25px;
+  text-align: center;
+  background: #eee5d9;
+  color: #5c493d;
+  overflow: hidden;
+}
+
+.final-ornament {
+  display: block;
+  color: #b99a68;
+  font-size: 30px;
+  margin: 15px auto;
+}
+
+.final-gratitude h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 36px;
+  font-weight: 400;
+  margin-bottom: 25px;
+}
+
+.final-gratitude p {
+  max-width: 550px;
+  margin: 15px auto;
+  font-size: 15px;
+  line-height: 1.9;
+  color: #77675c;
+}
+
+.final-gratitude h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 27px;
+  font-weight: 400;
+  font-style: italic;
+  color: #a78554;
+  margin-top: 25px;
+}
+
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 600px) {
+
+  .gratitude-section {
+    padding: 60px 22px;
+  }
+
+  .gratitude-section h2 {
+    font-size: 27px;
+  }
+
+  .gratitude-text {
+    font-size: 14px;
+  }
+
+  .gratitude-highlight {
+    font-size: 17px;
+  }
+
+  .final-gratitude {
+    padding: 65px 22px;
+  }
+
+  .final-gratitude h2 {
+    font-size: 29px;
+  }
+
+  .final-gratitude p {
+    font-size: 14px;
+  }
+
+}

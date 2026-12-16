@@ -1,4 +1,5 @@
 import "../styles/invitation.css";
+import "../styles/gratitude.css";
 import Countdown from "../components/Countdown";
 
 function Hero() {
@@ -45,6 +46,52 @@ function Hero() {
 
         </div>
       </section>
+
+
+{/* AGRADECIMIENTO ESPECIAL */}
+
+{/* AGRADECIMIENTO ESPECIAL */}
+<section className="gratitude-section">
+
+  <span className="gratitude-ornament">✧</span>
+
+  <p className="section-subtitle">
+    CON AMOR Y AGRADECIMIENTO
+  </p>
+
+  <h2>A las personas especiales de mi vida</h2>
+
+  <div className="gratitude-divider">
+    <span></span>
+    <span>♡</span>
+    <span></span>
+  </div>
+
+  <div className="gratitude-person">
+    <p className="gratitude-role">A mi mamá</p>
+    <h3>Cirila Trejo García</h3>
+  </div>
+
+  <div className="gratitude-person">
+    <p className="gratitude-role">A mi madrina</p>
+    <h3>Yesenia Salinas Trejo</h3>
+  </div>
+
+  <p className="gratitude-text">
+    Gracias por su amor, apoyo y por acompañarme
+    en cada paso de mi vida. Este momento tan
+    especial no sería lo mismo sin ustedes.
+  </p>
+
+  <p className="gratitude-highlight">
+    Con todo mi cariño, ¡gracias por ser parte de mi historia!
+  </p>
+
+  <span className="gratitude-ornament">✧</span>
+
+</section>
+
+
 
 
       {/* CUENTA REGRESIVA */}
@@ -139,6 +186,37 @@ function Hero() {
         </p>
 
       </section>
+
+
+{/* AGRADECIMIENTO FINAL */}
+<section className="final-gratitude">
+
+  <span className="final-ornament">✧</span>
+
+  <h2>Gracias por acompañarme</h2>
+
+  <p>
+    Mi corazón se llena de alegría al poder compartir
+    contigo este momento tan especial.
+  </p>
+
+  <p>
+    Gracias por ser parte de mis XV años y por hacer
+    que este día sea un recuerdo inolvidable.
+  </p>
+
+  <div className="final-divider">
+    <span></span>
+    <span>♡</span>
+    <span></span>
+  </div>
+
+  <h3>Con cariño, Yatziri</h3>
+
+  <span className="final-ornament">✧</span>
+
+</section>
+
 
     </div>
   );

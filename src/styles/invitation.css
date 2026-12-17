@@ -654,3 +654,31 @@
 
 
 /*-------------------Responsive section -------------------*/
+
+/* NOTA DE CÓDIGO DE VESTIMENTA */
+
+.dresscode-note {
+  max-width: 420px;
+  margin: 25px auto 0;
+  padding: 18px 22px;
+  border-top: 1px solid #c8b99f;
+  border-bottom: 1px solid #c8b99f;
+}
+
+.dresscode-note span {
+  display: block;
+  font-size: 22px;
+  color: #b99a68;
+  margin-bottom: 10px;
+}
+
+.dresscode-note p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #6b5b4d;
+  margin: 5px 0;
+}
+
+.dresscode-note strong {
+  color: #78815b;
+}

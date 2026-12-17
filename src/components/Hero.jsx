@@ -174,19 +174,28 @@ function Hero() {
       {/* CÓDIGO DE VESTIMENTA */}
       <RevealSection className="event-section">
 
-        <span className="event-icon">✧</span>
+  <span className="event-icon">✧</span>
 
-        <p className="section-subtitle">
-          CÓDIGO DE VESTIMENTA
-        </p>
+  <p className="section-subtitle">
+    CÓDIGO DE VESTIMENTA
+  </p>
 
-        <h2>Formal</h2>
+  <h2>Formal</h2>
+  <div className="dresscode-note">
+    <span>♡</span>
+    <p>
+      El color <strong>verde olivo</strong> estará reservado
+      exclusivamente para la quinceañera.
+    </p>
+    <p>
+      Agradeceremos su comprensión.
+    </p>
+  </div>
 
-        <p className="event-address">
-         Celebremos juntos esta ocasión tan especial con elegancia y estilo
-        </p>
 
-      </RevealSection>
+  
+
+</RevealSection>
 
 
 {/* AGRADECIMIENTO FINAL */}

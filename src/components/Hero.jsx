@@ -39,12 +39,19 @@ function Hero() {
             <span></span>
           </div>
 
-          <p className="scroll-text">
-            Descrubre
-          </p>
+          <div className="scroll-indicator">
 
-          <span className="scroll-arrow">↓</span>
+            <span className="scroll-text">
+              DESCUBRE
+            </span>
 
+            <span className="scroll-line"></span>
+
+            <span className="scroll-arrow">
+              ↓
+            </span>
+
+          </div>
         </div>
       </section>
 

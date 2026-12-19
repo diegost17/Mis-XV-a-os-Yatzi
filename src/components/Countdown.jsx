@@ -51,6 +51,15 @@ function Countdown() {
 
     <div className="countdown">
 
+      {/* FECHA DEL EVENTO */}
+      <div className="countdown-date">
+        <span>SÁBADO</span>
+        <h3>30 DE ENERO</h3>
+        <p>2027</p>
+      </div>
+
+      <div className="countdown-divider"></div>
+
       <p className="countdown-title">
         SOLO FALTAN
       </p>

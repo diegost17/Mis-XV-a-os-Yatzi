@@ -2,6 +2,11 @@ import "../styles/invitation.css";
 import "../styles/gratitude.css";
 import Countdown from "../components/Countdown";
 import RevealSection from "../components/RevealSection";
+import {
+  Church,
+  Building2,
+  Shirt
+} from "lucide-react";
 
 function Hero() {
   return (
@@ -115,7 +120,7 @@ function Hero() {
 
       {/* CEREMONIA RELIGIOSA */}
       <RevealSection className="event-section">
-        <span className="event-icon">✧</span>
+        <span className="event-icon"><Church /></span>
         <p className="section-subtitle">
           ACOMPÁÑAME A CELEBRAR
         </p>
@@ -146,7 +151,7 @@ function Hero() {
       {/* RECEPCIÓN */}
       <RevealSection className="event-section reception-section">
 
-        <span className="event-icon">✧</span>
+        <span className="event-icon"><Building2 /></span>
 
         <p className="section-subtitle">
           DESPUÉS DE LA CEREMONIA
@@ -181,7 +186,7 @@ function Hero() {
       {/* CÓDIGO DE VESTIMENTA */}
       <RevealSection className="event-section">
 
-  <span className="event-icon">✧</span>
+  <span className="event-icon"><Shirt /></span>
 
   <p className="section-subtitle">
     CÓDIGO DE VESTIMENTA
